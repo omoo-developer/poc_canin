@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "order_sn": "SPTEST123456",
+      "buyer_email": "palm@example.com",
+      "recipient_address": {
+        "name": "Palm Test",
+        "phone": "0891234567"
+      },
+      "order_status": "PAID",
+      "pay_time": "2025-08-26T10:00:00Z",
+      "items": [
+        {
+          "item_sku": "A",
+          "item_name": "Product A (Test)",
+          "quantity": 1,
+          "item_price": 299
+        }
+      ]
+    }
+  ]
+}

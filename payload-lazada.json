@@ -1,0 +1,22 @@
+{
+  "data": {
+    "orders": [
+      {
+        "order_id": "LZ123",
+        "buyer_email": "palm@example.com",
+        "buyer_name": "Palm",
+        "buyer_phone": "0890000000",
+        "status": "PAID",
+        "paid_time": "2025-08-26T10:15:00Z",
+        "items": [
+          {
+            "sku": "B-100",
+            "name": "Product B",
+            "quantity": 3,
+            "price": 120
+          }
+        ]
+      }
+    ]
+  }
+}
