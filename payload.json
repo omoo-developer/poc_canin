@@ -1,0 +1,13 @@
+{
+  "ordersn": "SHP1234567",
+  "status": "COMPLETED",
+  "buyer_userid": "987654321",
+  "note": "REF:KAN-7ABC12",
+  "recipient_address": { "phone": "0812345678", "name": "Palm", "city": "BKK" },
+  "item_list": [
+    { "item_sku": "RC-DOG-7.5", "item_name": "Royal Canin Maxi Adult 7.5kg", "amount": 1890.0 },
+    { "item_sku": "RC-CAT-7.5", "item_name": "Royal Canin Kitten 7.5kg", "amount": 2090.0 }
+  ],
+  "amount": 3980.0,
+  "create_time": 1724638200
+}
